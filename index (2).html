@@ -1,0 +1,585 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Hussein Nasef — writer, Alexandria</title>
+<meta name="description" content="Hussein Nasef writes campaigns, ad copy, songs, slogans and film stories in Alexandria, in Arabic and English.">
+<meta name="theme-color" content="#0a0a0a">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%230a0a0a'/%3E%3Ccircle cx='16' cy='16' r='7' fill='none' stroke='%23fff' stroke-width='2'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Changa+One&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#0a0a0a;--paper:#fff;--dim:#a3a3a3;--line:#242424;--dsp:'Changa One',Impact,'Arial Black',system-ui,sans-serif;--txt:system-ui,-apple-system,'Segoe UI',Roboto,Helvetica,Arial,sans-serif}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--ink);color:var(--paper);font-family:var(--txt);line-height:1.55;-webkit-font-smoothing:antialiased}
+img{max-width:100%;display:block}
+a{color:inherit}
+h1,h2,h3{font-family:var(--dsp);font-weight:400;line-height:1;margin:0;letter-spacing:.01em;text-transform:uppercase}
+p{margin:0}
+.wrap{width:min(1180px,100% - 2.5rem);margin-inline:auto}
+.eyebrow{font-size:.72rem;letter-spacing:.22em;text-transform:uppercase;color:var(--dim)}
+/* header */
+header{position:sticky;top:0;z-index:40;background:rgba(10,10,10,.92);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.hd{display:flex;align-items:center;gap:1.4rem;padding:.85rem 0}
+.mark{display:grid;place-items:center;width:38px;height:38px;border:2px solid var(--paper);border-radius:50%;font-family:var(--dsp);font-size:.9rem;text-decoration:none;flex:0 0 auto}
+.hd nav{display:flex;gap:1.3rem;margin-inline-start:auto;font-size:.9rem}
+.hd nav a{text-decoration:none;color:var(--dim);transition:color .15s}
+.hd nav a:hover{color:var(--paper)}
+.btn{display:inline-block;font-family:var(--txt);font-weight:700;font-size:.82rem;letter-spacing:.14em;text-transform:uppercase;text-decoration:none;padding:.85rem 1.5rem;border:0;background:var(--paper);color:var(--ink);cursor:pointer;transition:transform .15s ease,background .15s ease,color .15s ease}
+.btn:hover{background:#d8d8d8}
+.btn.line{background:transparent;color:var(--paper);border:1px solid #3a3a3a}
+.btn.line:hover{border-color:var(--paper)}
+/* hero */
+.hero{position:relative;overflow:hidden;border-bottom:1px solid var(--line)}
+.hero-in{position:relative;z-index:2;padding:clamp(3rem,9vw,6.5rem) 0 clamp(3rem,7vw,5rem)}
+.hero h1{font-size:clamp(2.7rem,10.5vw,8.2rem);line-height:.92}
+.hero h1 span{display:block}
+.hero h1 .red{color:#fff;-webkit-text-stroke:0}
+.lede{max-width:44ch;margin-top:1.4rem;font-size:clamp(1rem,1.5vw,1.15rem);color:#dcdcdc}
+.acts{display:flex;flex-wrap:wrap;gap:.7rem;margin-top:2rem}
+/* textures */
+.grain::before{content:"";position:absolute;inset:0;pointer-events:none;z-index:1;opacity:.5;
+background-image:url("data:image/svg+xml;utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' width='220' height='220'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='3'/%3E%3CfeColorMatrix type='saturate' values='0'/%3E%3C/filter%3E%3Crect width='220' height='220' filter='url(%23n)' opacity='0.32'/%3E%3C/svg%3E");
+background-size:220px 220px;mix-blend-mode:screen}
+.hero .hatch{position:absolute;right:-40px;top:12%;width:220px;height:70px;transform:rotate(-12deg);z-index:1;opacity:.5;background:repeating-linear-gradient(90deg,#fff 0 10px,transparent 10px 24px)}
+.hero .dots{position:absolute;left:-60px;bottom:-60px;width:280px;height:280px;z-index:1;opacity:.35;border-radius:50%;
+background-image:radial-gradient(#fff 1.4px,transparent 1.5px);background-size:11px 11px}
+.hero .ring{position:absolute;right:8%;bottom:6%;width:180px;height:180px;border-radius:50%;border:6px solid #fff;opacity:.12;z-index:1}
+/* sections */
+section{position:relative}
+.sec{padding:clamp(3rem,7vw,5.5rem) 0;border-bottom:1px solid var(--line)}
+.sec-head{display:flex;flex-wrap:wrap;align-items:baseline;gap:.4rem 1.5rem;margin-bottom:2.2rem}
+.sec-head h2{font-size:clamp(1.8rem,4.4vw,3rem)}
+.sec-head p{color:var(--dim);font-size:.95rem;max-width:44ch}
+/* cards */
+.cards{display:grid;grid-template-columns:repeat(4,1fr);gap:0;border-top:1px solid var(--line)}
+.card{padding:1.5rem 1.2rem 1.7rem;border-bottom:1px solid var(--line);border-inline-end:1px solid var(--line)}
+.card:nth-child(4n){border-inline-end:0}
+.card b{display:block;font-family:var(--dsp);font-size:.95rem;color:#6d6d6d;margin-bottom:.9rem}
+.card h3{font-size:1.32rem;margin-bottom:.5rem}
+.card p{font-size:.92rem;color:#b8b8b8;line-height:1.5}
+/* work */
+.work{display:grid;grid-template-columns:1fr 1fr;gap:0;border-top:1px solid var(--line)}
+.rec{padding:1.6rem 1.4rem;border-bottom:1px solid var(--line);border-inline-end:1px solid var(--line);transition:background .18s}
+.rec:nth-child(2n){border-inline-end:0}
+.rec:hover{background:#121212}
+.rec .n{font-family:var(--dsp);font-size:.85rem;color:#6d6d6d}
+.rec h3{font-size:1.5rem;margin:.35rem 0 .5rem}
+.rec p{font-size:.92rem;color:#b8b8b8;max-width:42ch}
+.rec a{display:inline-block;margin-top:.9rem;font-size:.78rem;letter-spacing:.16em;text-transform:uppercase;text-decoration:none;border-bottom:1px solid #4a4a4a;padding-bottom:.15rem}
+.rec a:hover{border-color:#fff}
+/* cta */
+.cta{position:relative;overflow:hidden;padding:clamp(3.5rem,8vw,6rem) 0;text-align:center;border-bottom:1px solid var(--line)}
+.cta h2{font-size:clamp(2rem,6vw,4rem);position:relative;z-index:2}
+.cta p{position:relative;z-index:2;color:#d2d2d2;margin:.9rem auto 1.8rem;max-width:38ch}
+.cta .btn{position:relative;z-index:2}
+/* footer */
+footer{padding:2rem 0 2.6rem;position:relative}
+.ft{display:flex;flex-wrap:wrap;gap:1rem;align-items:center;justify-content:space-between;font-size:.82rem;color:var(--dim)}
+.soc{display:flex;gap:.7rem}
+.soc a{display:grid;place-items:center;width:34px;height:34px;border:1px solid #333;border-radius:50%;text-decoration:none;font-size:.62rem;letter-spacing:.06em;text-transform:uppercase;color:#cfcfcf;transition:border-color .15s,color .15s}
+.soc a:hover{border-color:#fff;color:#fff}
+/* hidden gate dot */
+#gate{position:absolute;right:2px;bottom:2px;width:12px;height:12px;border-radius:50%;background:#141414;border:0;padding:0;cursor:default;color:transparent;font-size:0;line-height:0;-webkit-appearance:none;appearance:none}
+#gate:focus{outline:none}
+/* modal */
+.ov{position:fixed;inset:0;z-index:90;display:none;align-items:center;justify-content:center;padding:1rem;background:rgba(0,0,0,.82);backdrop-filter:blur(3px)}
+.ov.on{display:flex}
+.panel{background:#0d0d0d;border:1px solid #333;width:min(420px,100%);padding:1.6rem;box-shadow:0 30px 80px rgba(0,0,0,.7)}
+.panel h3{font-size:1.5rem;margin-bottom:.3rem}
+.panel .sub{font-size:.8rem;color:var(--dim);margin-bottom:1.2rem}
+.field{margin-bottom:.9rem}
+.field label{display:block;font-size:.7rem;letter-spacing:.16em;text-transform:uppercase;color:var(--dim);margin-bottom:.35rem}
+.field input,.field textarea,.field select{width:100%;background:#141414;border:1px solid #333;color:#fff;padding:.65rem .7rem;font-family:var(--txt);font-size:.92rem}
+.field input:focus,.field textarea:focus{outline:1px solid #fff;border-color:#fff}
+.err{color:#ff5a5a;font-size:.8rem;min-height:1.1rem;margin-top:.2rem}
+.acts2{display:flex;gap:.6rem;margin-top:.6rem}
+.acts2 .btn{flex:1;text-align:center;padding:.8rem 1rem}
+.btn.ghost{background:transparent;border:1px solid #3a3a3a;color:#fff}
+/* editor */
+.ed{position:fixed;inset:0;z-index:95;background:#0a0a0a;display:none;flex-direction:column}
+.ed.on{display:flex}
+.ed-top{display:flex;align-items:center;gap:1rem;padding:.8rem 1.1rem;border-bottom:1px solid #262626;flex-wrap:wrap}
+.ed-top h3{font-size:1.1rem}
+.ed-top .tabs{display:flex;gap:.3rem;margin-inline-start:auto;flex-wrap:wrap}
+.ed-top .tabs button{background:transparent;border:1px solid #333;color:#bbb;padding:.4rem .8rem;font-size:.75rem;letter-spacing:.08em;text-transform:uppercase;cursor:pointer}
+.ed-top .tabs button.on{background:#fff;color:#000;border-color:#fff}
+.ed-body{overflow:auto;padding:1.2rem;flex:1}
+.ed-sec{display:none;max-width:760px;margin:0 auto}
+.ed-sec.on{display:block}
+.row{display:grid;grid-template-columns:1fr 1fr;gap:.8rem}
+.item{border:1px solid #262626;padding:1rem;margin-bottom:.9rem}
+.item .hd2{display:flex;align-items:center;gap:.6rem;margin-bottom:.6rem}
+.item .hd2 b{font-family:var(--dsp);color:#777;font-size:.8rem}
+.item .hd2 .del{margin-inline-start:auto;background:transparent;border:1px solid #3a3a3a;color:#ff6b6b;font-size:.7rem;padding:.25rem .6rem;cursor:pointer}
+.add{background:transparent;border:1px dashed #3a3a3a;color:#ccc;padding:.7rem;width:100%;cursor:pointer;font-size:.8rem}
+.ed-foot{border-top:1px solid #262626;padding:.8rem 1.1rem;display:flex;gap:.8rem;align-items:center}
+.ed-foot .st{font-size:.8rem;color:var(--dim);margin-inline-start:auto}
+@media (max-width:900px){
+.cards{grid-template-columns:1fr 1fr}
+.card:nth-child(4n){border-inline-end:1px solid var(--line)}
+.card:nth-child(2n){border-inline-end:0}
+.work{grid-template-columns:1fr}
+.rec{border-inline-end:0}
+.hd nav{display:none}
+.hero .hatch,.hero .ring,.hero .dots{display:none}
+.row{grid-template-columns:1fr}
+}
+@media (max-width:520px){
+.cards{grid-template-columns:1fr}
+.card{border-inline-end:0}
+.hero-in{padding-top:2.4rem}
+}
+@media (prefers-reduced-motion:reduce){*{transition:none!important}}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap hd">
+    <a class="mark" href="#top" aria-label="Hussein Nasef">HN</a>
+    <nav aria-label="Page">
+      <a href="#what">What I do</a>
+      <a href="#work">Work</a>
+      <a href="#hello">Say hello</a>
+    </nav>
+    <a class="btn" id="hdCta" href="https://wa.me/201270193544" target="_blank" rel="noopener">WhatsApp</a>
+  </div>
+</header>
+
+<main id="top">
+  <section class="hero grain">
+    <div class="hatch" aria-hidden="true"></div>
+    <div class="dots" aria-hidden="true"></div>
+    <div class="ring" aria-hidden="true"></div>
+    <div class="wrap hero-in">
+      <p class="eyebrow" id="eyebrow">Marketing and content writer, Alexandria</p>
+      <h1 id="name"><span>Hussein</span><span>Nasef</span></h1>
+      <p class="lede" id="lede">I write campaigns, ad copy, songs, slogans and film stories, in Arabic and English.</p>
+      <div class="acts">
+        <a class="btn" id="cta1" href="https://wa.me/201270193544?text=Hello%20Hussein%2C%20here%20is%20the%20brief%3A" target="_blank" rel="noopener">WhatsApp me</a>
+        <a class="btn line" id="cta2" href="#work">See the work</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec" id="what">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2 id="svcTitle">What I do</h2>
+        <p id="svcNote">Eight things, and most jobs use three of them at once.</p>
+      </div>
+      <div class="cards" id="cards">
+        <article class="card"><b>01</b><h3>Campaigns</h3><p>An idea that holds a whole campaign, then everything that hangs off it.</p></article>
+        <article class="card"><b>02</b><h3>Ad copy</h3><p>Headlines, taglines and scripts that fit the format they land in.</p></article>
+        <article class="card"><b>03</b><h3>Content</h3><p>Long-form writing, brand voice, the words a brand says every day.</p></article>
+        <article class="card"><b>04</b><h3>Songs</h3><p>Hooks, lyrics and jingles, written to a brief and to a melody.</p></article>
+        <article class="card"><b>05</b><h3>Slogans</h3><p>The short line a campaign is remembered by.</p></article>
+        <article class="card"><b>06</b><h3>Film stories</h3><p>Treatments and scripts for short film, ads and everything between.</p></article>
+        <article class="card"><b>07</b><h3>Social</h3><p>Grids, captions and the scripts behind short video.</p></article>
+        <article class="card"><b>08</b><h3>Websites</h3><p>Copy and the build: the site a brand is judged by.</p></article>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec" id="work">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2 id="workTitle">Selected work</h2>
+        <p id="workNote">Sites I wrote and built, from the copy to the launch.</p>
+      </div>
+      <div class="work" id="workList">
+        <article class="rec"><div class="n">01</div><h3>Seentrx</h3><p>A creative studio site: identity, copy and the build.</p><a href="https://seentrx.pages.dev/" target="_blank" rel="noopener">Visit</a></article>
+        <article class="rec"><div class="n">02</div><h3>Nature Decor</h3><p>Plant care site in Arabic and English, with a library of care guides.</p><a href="https://nature.decor.spottt.com/" target="_blank" rel="noopener">Visit</a></article>
+        <article class="rec"><div class="n">03</div><h3>Start Mind</h3><p>An education site: sections, languages and a contact route that works.</p><a href="https://start.mind.ltlegl.com/" target="_blank" rel="noopener">Visit</a></article>
+        <article class="rec"><div class="n">04</div><h3>YEN Media</h3><p>A media company site, written and built end to end.</p><a href="https://yen.theonlycompany.com/" target="_blank" rel="noopener">Visit</a></article>
+        <article class="rec"><div class="n">05</div><h3>Hossam Law</h3><p>A law office site: practice areas, tone and structure.</p><a href="https://husseinnasef.github.io/hossam-law/" target="_blank" rel="noopener">Visit</a></article>
+        <article class="rec"><div class="n">06</div><h3>Yomna Ayman</h3><p>A UGC creator's page, written and built.</p><a href="https://yomna.ayman.lecreativity.com/" target="_blank" rel="noopener">Visit</a></article>
+      </div>
+    </div>
+  </section>
+
+  <section class="cta grain">
+    <div class="wrap">
+      <h2 id="ctaTitle">Have something to launch?</h2>
+      <p id="ctaText">Send the brief on WhatsApp. A paragraph is enough to start.</p>
+      <a class="btn" id="cta3" href="https://wa.me/201270193544?text=Hello%20Hussein%2C%20here%20is%20the%20brief%3A" target="_blank" rel="noopener">WhatsApp me</a>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap ft">
+    <p id="footLine">Alexandria, Egypt · Arabic and English</p>
+    <nav class="soc" id="socials" aria-label="Elsewhere">
+      <a href="https://wa.me/201270193544" target="_blank" rel="noopener">wa</a>
+      <a href="https://www.instagram.com/seentrx" target="_blank" rel="noopener">ig</a>
+      <a href="https://www.facebook.com/seentrx" target="_blank" rel="noopener">fb</a>
+    </nav>
+  </div>
+  <button id="gate" type="button" tabindex="-1" aria-hidden="true" title="">.</button>
+</footer>
+
+<script>
+(function(){
+  "use strict";
+  var SHEET_ID = "1zgimkTbQNN_OhkTfbGcSy8K9yozRWMc1y61g9AkKuRo";
+  var API = "https://script.google.com/macros/s/AKfycbz-1gXVIATkRSgNoyfzlxHnGKJqt6fB7LjPgA-YQfW__DtCEjWYfx7Sl-FAem4gBfUTnw/exec";
+  var TABS = {site:"النصوص", cards:"الكروت", work:"الأعمال", social:"السوشيال"};
+  var KEYS = ["الاسم","السطر العلوي","الوصف","زر أول","زر تاني","عنوان الخدمات","سطر الخدمات","عنوان الأعمال","سطر الأعمال","سؤال الختام","نص الختام","سطر الفوتر","رقم الواتساب"];
+  var MAP = {"الاسم":"name","السطر العلوي":"eyebrow","الوصف":"lede","زر أول":"cta1","زر تاني":"cta2","عنوان الخدمات":"svcTitle","سطر الخدمات":"svcNote","عنوان الأعمال":"workTitle","سطر الأعمال":"workNote","سؤال الختام":"ctaTitle","نص الختام":"ctaText","سطر الفوتر":"footLine","رقم الواتساب":"wa"};
+
+  var state = {site:{}, cards:[], work:[], social:[]};
+
+  /* ---------- read what is on the page, so the editor works even if the sheet is empty ---------- */
+  function fromDom(){
+    var s = {};
+    Object.keys(MAP).forEach(function(k){
+      var el = document.getElementById(MAP[k]);
+      if (el) s[k] = el.textContent.trim();
+    });
+    s["رقم الواتساب"] = "201270193544";
+    var cards = [].map.call(document.querySelectorAll("#cards .card"), function(c){
+      return [c.querySelector("b").textContent.trim(), c.querySelector("h3").textContent.trim(), c.querySelector("p").textContent.trim()];
+    });
+    var work = [].map.call(document.querySelectorAll("#workList .rec"), function(r){
+      return [r.querySelector(".n").textContent.trim(), r.querySelector("h3").textContent.trim(), r.querySelector("p").textContent.trim(), r.querySelector("a").getAttribute("href")];
+    });
+    var social = [].map.call(document.querySelectorAll("#socials a"), function(a){
+      return [a.getAttribute("aria-label") || a.textContent.trim(), a.getAttribute("href")];
+    });
+    return {site:s, cards:cards, work:work, social:social};
+  }
+
+  /* ---------- sheet read ---------- */
+  var cbN = 0;
+  function jsonp(url){
+    return new Promise(function(res, rej){
+      var name = "__g" + Date.now() + (cbN++);
+      var s = document.createElement("script");
+      var t = setTimeout(function(){ cleanup(); rej(new Error("timeout")); }, 12000);
+      function cleanup(){ clearTimeout(t); delete window[name]; if (s.parentNode) s.parentNode.removeChild(s); }
+      window[name] = function(d){ cleanup(); res(d); };
+      s.onerror = function(){ cleanup(); rej(new Error("net")); };
+      s.src = url.replace("__CB__", name);
+      document.head.appendChild(s);
+    });
+  }
+  function tabUrl(tab){
+    return "https://docs.google.com/spreadsheets/d/" + SHEET_ID + "/gviz/tq?tqx=out:json;responseHandler:__CB__&headers=1&sheet=" + encodeURIComponent(tab) + "&_=" + Date.now();
+  }
+  function rows(res){
+    if (!res || !res.table) return [];
+    var labels = (res.table.cols || []).map(function(c){ return (c.label || "").trim(); });
+    return (res.table.rows || []).map(function(r){
+      var o = {};
+      (r.c || []).forEach(function(cell, i){
+        var k = labels[i]; if (!k) return;
+        o[k] = !cell ? "" : (cell.f != null ? String(cell.f) : (cell.v == null ? "" : String(cell.v)));
+      });
+      return o;
+    });
+  }
+
+  /* ---------- apply ---------- */
+  function txt(id, v){ if (!v) return; var el = document.getElementById(id); if (el) el.textContent = v; }
+
+  function applySite(o){
+    txt("name", null);
+    if (o["الاسم"]) {
+      var parts = o["الاسم"].trim().split(/\s+/);
+      var h1 = document.getElementById("name");
+      h1.textContent = "";
+      parts.forEach(function(p){ var sp = document.createElement("span"); sp.textContent = p; h1.appendChild(sp); });
+    }
+    ["السطر العلوي","الوصف","زر أول","زر تاني","عنوان الخدمات","سطر الخدمات","عنوان الأعمال","سطر الأعمال","سؤال الختام","نص الختام","سطر الفوتر"].forEach(function(k){
+      var el = document.getElementById(MAP[k]);
+      if (el && o[k]) el.textContent = o[k];
+    });
+    if (o["رقم الواتساب"]) {
+      var wa = o["رقم الواتساب"].replace(/[^\d]/g, "");
+      ["cta1","cta3","hdCta"].forEach(function(id){
+        var a = document.getElementById(id);
+        if (a) a.href = "https://wa.me/" + wa + "?text=" + encodeURIComponent("Hello Hussein, here is the brief:");
+      });
+    }
+  }
+
+  function applyCards(list){
+    if (!list.length) return;
+    var box = document.getElementById("cards");
+    box.textContent = "";
+    list.forEach(function(r){
+      var n = (r["الرقم"]||"").trim(), ti = (r["العنوان"]||"").trim(), de = (r["الوصف"]||"").trim();
+      if (!ti) return;
+      var a = document.createElement("article"); a.className = "card";
+      var b = document.createElement("b"); b.textContent = n; a.appendChild(b);
+      var h = document.createElement("h3"); h.textContent = ti; a.appendChild(h);
+      var p = document.createElement("p"); p.textContent = de; a.appendChild(p);
+      box.appendChild(a);
+    });
+  }
+
+  function applyWork(list){
+    if (!list.length) return;
+    var box = document.getElementById("workList");
+    box.textContent = "";
+    list.forEach(function(r){
+      var n=(r["الرقم"]||"").trim(), ti=(r["العنوان"]||"").trim(), de=(r["الوصف"]||"").trim(), li=(r["اللينك"]||"").trim();
+      if (!ti) return;
+      var a = document.createElement("article"); a.className = "rec";
+      var nb = document.createElement("div"); nb.className="n"; nb.textContent=n; a.appendChild(nb);
+      var h = document.createElement("h3"); h.textContent=ti; a.appendChild(h);
+      var p = document.createElement("p"); p.textContent=de; a.appendChild(p);
+      if (li){ var l=document.createElement("a"); l.href=li; l.target="_blank"; l.rel="noopener"; l.textContent="Visit"; a.appendChild(l); }
+      box.appendChild(a);
+    });
+  }
+
+  function applySocial(list){
+    if (!list.length) return;
+    var box = document.getElementById("socials");
+    box.textContent = "";
+    list.forEach(function(r){
+      var n=(r["الاسم"]||"").trim(), li=(r["اللينك"]||"").trim();
+      if (!li) return;
+      var a=document.createElement("a"); a.href=li; a.target="_blank"; a.rel="noopener"; a.textContent=n.slice(0,2).toLowerCase();
+      a.setAttribute("aria-label", n); box.appendChild(a);
+    });
+  }
+
+  function loadSheet(){
+    return Promise.all([
+      jsonp(tabUrl(TABS.site)), jsonp(tabUrl(TABS.cards)), jsonp(tabUrl(TABS.work)), jsonp(tabUrl(TABS.social))
+    ]).then(function(res){
+      var site = {}, r0 = rows(res[0]);
+      r0.forEach(function(r){ var k=(r["الحقل"]||"").trim(); if (k) site[k]=(r["القيمة"]||"").trim(); });
+      if (Object.keys(site).length) { applySite(site); state.site = Object.assign(state.site, site); }
+      var cards = rows(res[1]).filter(function(r){ return (r["العنوان"]||"").trim(); });
+      var work = rows(res[2]).filter(function(r){ return (r["العنوان"]||"").trim(); });
+      var social = rows(res[3]).filter(function(r){ return (r["اللينك"]||"").trim(); });
+      if (cards.length){ applyCards(cards); state.cards = cards.map(function(r){ return [(r["الرقم"]||"").trim(),(r["العنوان"]||"").trim(),(r["الوصف"]||"").trim()]; }); }
+      if (work.length){ applyWork(work); state.work = work.map(function(r){ return [(r["الرقم"]||"").trim(),(r["العنوان"]||"").trim(),(r["الوصف"]||"").trim(),(r["اللينك"]||"").trim()]; }); }
+      if (social.length){ applySocial(social); state.social = social.map(function(r){ return [(r["الاسم"]||"").trim(),(r["اللينك"]||"").trim()]; }); }
+    });
+  }
+
+  /* ---------- hidden gate ---------- */
+  var clicks = 0, gateArmed = true;
+  function gateHit(){
+    if (!gateArmed) return;
+    clicks++;
+    if (clicks >= 20){ gateArmed = false; clicks = 0; openLogin(); }
+  }
+
+  /* ---------- ui ---------- */
+  function el(tag, cls, html){ var n=document.createElement(tag); if(cls) n.className=cls; if(html!=null) n.innerHTML=html; return n; }
+
+  var ov, panel, edRoot, creds = null;
+
+  function buildLogin(){
+    ov = el("div","ov");
+    ov.innerHTML = '<div class="panel" role="dialog" aria-modal="true" aria-labelledby="lgT">'
+      + '<h3 id="lgT">Editor access</h3><p class="sub">Sign in to edit the text on this page.</p>'
+      + '<div class="field"><label for="u">Username</label><input id="u" autocomplete="username" spellcheck="false"></div>'
+      + '<div class="field"><label for="p">Password</label><input id="p" type="password" autocomplete="current-password"></div>'
+      + '<div class="err" id="err"></div>'
+      + '<div class="acts2"><button class="btn ghost" id="cancel" type="button">Cancel</button><button class="btn" id="ok" type="button">Sign in</button></div>'
+      + '</div>';
+    document.body.appendChild(ov);
+    ov.querySelector("#cancel").addEventListener("click", closeLogin);
+    ov.querySelector("#ok").addEventListener("click", tryLogin);
+    ov.querySelector("#p").addEventListener("keydown", function(e){ if (e.key === "Enter") tryLogin(); });
+    ov.addEventListener("click", function(e){ if (e.target === ov) closeLogin(); });
+  }
+
+  var tries = 0, lockUntil = 0;
+  function openLogin(){ buildLogin(); ov.classList.add("on"); setTimeout(function(){ var u=document.getElementById("u"); if(u) u.focus(); }, 30); }
+  function closeLogin(){ if (ov) ov.classList.remove("on"); }
+
+  function tryLogin(){
+    var u = document.getElementById("u").value.trim();
+    var p = document.getElementById("p").value;
+    var err = document.getElementById("err");
+    err.textContent = "";
+    if (Date.now() < lockUntil){ err.textContent = "Too many attempts. Wait a moment."; return; }
+    if (!u || !p){ err.textContent = "Enter a username and password."; return; }
+    var btn = document.getElementById("ok"); btn.disabled = true; btn.textContent = "Checking";
+    fetch(API, {method:"POST", headers:{"Content-Type":"text/plain;charset=utf-8"}, body: JSON.stringify({u:u, p:p, action:"login"})})
+      .then(function(r){ return r.json(); })
+      .then(function(d){
+        btn.disabled = false; btn.textContent = "Sign in";
+        if (d && d.ok){ creds = {u:u, p:p}; closeLogin(); openEditor(); }
+        else {
+          tries++;
+          if (d && d.error === "rate"){ lockUntil = Date.now() + 60000; err.textContent = "Too many attempts. Wait a minute."; }
+          else if (tries >= 4){ lockUntil = Date.now() + 30000; err.textContent = "Wrong username or password."; }
+          else err.textContent = "Wrong username or password.";
+        }
+      })
+      .catch(function(){
+        btn.disabled = false; btn.textContent = "Sign in";
+        err.textContent = "Could not reach the server. Try again.";
+      });
+  }
+
+  /* ---------- editor ---------- */
+  function openEditor(){
+    if (!edRoot) buildEditor();
+    fillEditor();
+    edRoot.classList.add("on");
+    document.body.style.overflow = "hidden";
+  }
+  function closeEditor(){
+    if (edRoot) edRoot.classList.remove("on");
+    document.body.style.overflow = "";
+  }
+
+  function buildEditor(){
+    edRoot = el("div","ed");
+    edRoot.innerHTML =
+      '<div class="ed-top"><h3>Edit the page</h3>'
+      + '<div class="tabs"><button data-t="site" class="on">Text</button><button data-t="cards">Cards</button><button data-t="work">Work</button><button data-t="social">Social</button></div>'
+      + '</div>'
+      + '<div class="ed-body">'
+      + '<div class="ed-sec on" data-s="site"><div id="edSite"></div></div>'
+      + '<div class="ed-sec" data-s="cards"><div id="edCards"></div><button class="add" data-add="cards" type="button">+ Add a card</button></div>'
+      + '<div class="ed-sec" data-s="work"><div id="edWork"></div><button class="add" data-add="work" type="button">+ Add a work block</button></div>'
+      + '<div class="ed-sec" data-s="social"><div id="edSocial"></div><button class="add" data-add="social" type="button">+ Add a link</button></div>'
+      + '</div>'
+      + '<div class="ed-foot"><button class="btn" id="saveBtn" type="button">Save</button><button class="btn ghost" id="closeBtn" type="button">Close</button><span class="st" id="st"></span></div>';
+    document.body.appendChild(edRoot);
+
+    edRoot.querySelectorAll(".tabs button").forEach(function(b){
+      b.addEventListener("click", function(){
+        edRoot.querySelectorAll(".tabs button").forEach(function(x){ x.classList.remove("on"); });
+        b.classList.add("on");
+        edRoot.querySelectorAll(".ed-sec").forEach(function(s){ s.classList.toggle("on", s.getAttribute("data-s") === b.getAttribute("data-t")); });
+      });
+    });
+    edRoot.querySelectorAll("[data-add]").forEach(function(b){
+      b.addEventListener("click", function(){
+        var which = b.getAttribute("data-add");
+        if (which === "cards") state.cards.push([String(state.cards.length+1).padStart(2,"0"), "", ""]);
+        if (which === "work") state.work.push([String(state.work.length+1).padStart(2,"0"), "", "", ""]);
+        if (which === "social") state.social.push(["", ""]);
+        fillEditor();
+      });
+    });
+    edRoot.querySelector("#closeBtn").addEventListener("click", closeEditor);
+    edRoot.querySelector("#saveBtn").addEventListener("click", save);
+  }
+
+  function field(label, value, onInput, opts){
+    var w = el("div","field");
+    var l = el("label"); l.textContent = label; w.appendChild(l);
+    var inp;
+    if (opts && opts.area){ inp = document.createElement("textarea"); inp.rows = 3; }
+    else { inp = document.createElement("input"); inp.type = "text"; }
+    inp.value = value || "";
+    inp.addEventListener("input", function(){ onInput(inp.value); });
+    w.appendChild(inp);
+    return w;
+  }
+
+  function fillEditor(){
+    var s = document.getElementById("edSite");
+    if (s){
+      s.textContent = "";
+      KEYS.forEach(function(k){
+        s.appendChild(field(k, state.site[k] || "", function(v){ state.site[k] = v; }));
+      });
+    }
+    var c = document.getElementById("edCards");
+    if (c){
+      c.textContent = "";
+      state.cards.forEach(function(row, i){
+        var box = el("div","item");
+        var hd = el("div","hd2");
+        var b = el("b"); b.textContent = "Card " + (i+1); hd.appendChild(b);
+        var del = document.createElement("button"); del.type="button"; del.className="del"; del.textContent="Remove";
+        del.addEventListener("click", function(){ state.cards.splice(i,1); fillEditor(); });
+        hd.appendChild(del); box.appendChild(hd);
+        box.appendChild(field("Number", row[0], function(v){ row[0]=v; }));
+        box.appendChild(field("Title", row[1], function(v){ row[1]=v; }));
+        box.appendChild(field("Text", row[2], function(v){ row[2]=v; }, {area:true}));
+        c.appendChild(box);
+      });
+    }
+    var w = document.getElementById("edWork");
+    if (w){
+      w.textContent = "";
+      state.work.forEach(function(row, i){
+        var box = el("div","item");
+        var hd = el("div","hd2");
+        var b = el("b"); b.textContent = "Work " + (i+1); hd.appendChild(b);
+        var del = document.createElement("button"); del.type="button"; del.className="del"; del.textContent="Remove";
+        del.addEventListener("click", function(){ state.work.splice(i,1); fillEditor(); });
+        hd.appendChild(del); box.appendChild(hd);
+        var r1 = el("div","row");
+        r1.appendChild(field("Number", row[0], function(v){ row[0]=v; }));
+        r1.appendChild(field("Title", row[1], function(v){ row[1]=v; }));
+        box.appendChild(r1);
+        box.appendChild(field("One line about it", row[2], function(v){ row[2]=v; }, {area:true}));
+        box.appendChild(field("Link", row[3], function(v){ row[3]=v; }));
+        w.appendChild(box);
+      });
+    }
+    var so = document.getElementById("edSocial");
+    if (so){
+      so.textContent = "";
+      state.social.forEach(function(row, i){
+        var box = el("div","item");
+        var hd = el("div","hd2");
+        var b = el("b"); b.textContent = "Link " + (i+1); hd.appendChild(b);
+        var del = document.createElement("button"); del.type="button"; del.className="del"; del.textContent="Remove";
+        del.addEventListener("click", function(){ state.social.splice(i,1); fillEditor(); });
+        hd.appendChild(del); box.appendChild(hd);
+        var r1 = el("div","row");
+        r1.appendChild(field("Name", row[0], function(v){ row[0]=v; }));
+        r1.appendChild(field("URL", row[1], function(v){ row[1]=v; }));
+        box.appendChild(r1);
+        so.appendChild(box);
+      });
+    }
+  }
+
+  function setStatus(t){ var s = document.getElementById("st"); if (s) s.textContent = t; }
+
+  function save(){
+    var btn = document.getElementById("saveBtn");
+    if (!creds){ setStatus("Sign in again."); return; }
+    btn.disabled = true; setStatus("Saving…");
+    var data = {
+      site: KEYS.map(function(k){ return [k, state.site[k] || ""]; }),
+      cards: state.cards.filter(function(r){ return (r[1]||"").trim(); }),
+      work: state.work.filter(function(r){ return (r[1]||"").trim(); }),
+      social: state.social.filter(function(r){ return (r[1]||"").trim(); })
+    };
+    fetch(API, {method:"POST", headers:{"Content-Type":"text/plain;charset=utf-8"}, body: JSON.stringify({u:creds.u, p:creds.p, action:"save", data:data})})
+      .then(function(r){ return r.json(); })
+      .then(function(d){
+        btn.disabled = false;
+        if (d && d.ok){
+          setStatus("Saved. Reloading…");
+          setTimeout(function(){ location.reload(); }, 700);
+        } else if (d && d.error === "auth"){ setStatus("Session expired. Sign in again."); }
+        else if (d && d.error === "rate"){ setStatus("Too many saves. Wait a minute."); }
+        else { setStatus("Could not save. Try again."); }
+      })
+      .catch(function(){ btn.disabled = false; setStatus("Could not reach the server."); });
+  }
+
+  /* ---------- boot ---------- */
+  document.addEventListener("DOMContentLoaded", function(){
+    state = fromDom();
+    document.getElementById("gate").addEventListener("click", gateHit);
+    loadSheet().catch(function(){ /* the page keeps what is written in it */ });
+  });
+})();
+</script>
+</body>
+</html>
