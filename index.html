@@ -415,9 +415,11 @@ footer{padding:2rem 0 2.6rem;position:relative}
         if (d && d.ok){ creds = {u:u, p:p}; closeLogin(); openEditor(); }
         else {
           tries++;
-          if (d && d.error === "rate"){ lockUntil = Date.now() + 60000; err.textContent = "Too many attempts. Wait a minute."; }
-          else if (tries >= 4){ lockUntil = Date.now() + 30000; err.textContent = "Wrong username or password."; }
-          else err.textContent = "Wrong username or password.";
+          if (d && d.error === "locked"){
+            var m = (d && d.minutes) ? d.minutes : 30;
+            lockUntil = Date.now() + m * 60000;
+            err.textContent = "Too many tries. Locked for " + m + " minutes.";
+          } else err.textContent = "Wrong username or password.";
         }
       })
       .catch(function(){
@@ -567,7 +569,7 @@ footer{padding:2rem 0 2.6rem;position:relative}
           setStatus("Saved. Reloading…");
           setTimeout(function(){ location.reload(); }, 700);
         } else if (d && d.error === "auth"){ setStatus("Session expired. Sign in again."); }
-        else if (d && d.error === "rate"){ setStatus("Too many saves. Wait a minute."); }
+        else if (d && d.error === "locked"){ setStatus("Locked after too many tries. Wait " + ((d && d.minutes) || 30) + " minutes."); }
         else { setStatus("Could not save. Try again."); }
       })
       .catch(function(){ btn.disabled = false; setStatus("Could not reach the server."); });
